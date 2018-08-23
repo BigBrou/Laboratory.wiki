@@ -24,4 +24,7 @@
    - don't check the data when it is extracted(sample).
 
 #### 3. Explore Data for insight
-   - 
+   - Investigate features of the data
+   - Categorize the target attributes when implemented supervised training
+   - Visualize the data
+   - Investigate correlation the among the features
